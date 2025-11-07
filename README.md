@@ -22,7 +22,7 @@
 
 ## Pourquoi les mots très fréquents ont-ils souvent un poids faible ?
 
-→ Parce qu’ils n’apportent pas de sens spécifique au document
+- Parce qu’ils n’apportent pas de sens spécifique au document
 
 ## Exemple où TF-IDF est plus utile que BoW :
 
