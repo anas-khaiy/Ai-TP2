@@ -13,3 +13,17 @@
 ## Que perd-on en supprimant l’ordre des mots ?
 - On perd le contexte grammatical et sémantique :
 
+# Partie 6 — Représentation TF-IDF
+
+## Différence principale entre BoW et TF-IDF :
+
+- BoW compte les mots (fréquence brute)
+- TF-IDF pondère les mots selon leur importance dans le corpus
+
+## Pourquoi les mots très fréquents ont-ils souvent un poids faible ?
+
+→ Parce qu’ils n’apportent pas de sens spécifique au document
+
+## Exemple où TF-IDF est plus utile que BoW :
+
+- Quand on veut classifier des articles ou emails par sujet.
